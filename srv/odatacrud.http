@@ -1,0 +1,34 @@
+GET http://localhost:4004/odata/v4/library-srv/
+
+### 
+GET http://localhost:4004/odata/v4/library-srv/BooksSet(550e8400-e29b-41d4-a716-446655440003)
+
+###
+GET http://localhost:4004/odata/v4/library-srv/BooksSet
+
+###
+POST http://localhost:4004/odata/v4/library-srv/BooksSet
+Content-Type: application/json
+
+{
+  "title": "Effective Java",
+  "author": "Joshua Bloch",
+  "price": 477.75,
+  "publishedDate": "2018-01-06T00:00:00",
+  "digitalCopy": true
+}
+
+###
+PUT http://localhost:4004/odata/v4/library-srv/BooksSet(6c8b29d4-6453-485d-9402-3a4eea2dd56d)
+Content-Type: application/json
+
+{
+  "title": "Effective Java44447777",
+  "author": "Joshua Bloch47",
+  "price": 47.75,
+  "publishedDate": "2018-01-06T00:00:00",
+  "digitalCopy": true
+}
+
+###
+DELETE http://localhost:4004/odata/v4/library-srv/BooksSet(fc3621cf-fcff-4482-9cd6-c0c915c8b2eb)
